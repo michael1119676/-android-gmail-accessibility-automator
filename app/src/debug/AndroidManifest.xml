@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <receiver
+            android:name=".debug.DebugSelfTestReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.example.neomailautomator.DEBUG_SELF_TEST" />
+                <action android:name="com.example.neomailautomator.DEBUG_SET_AUTOMATION" />
+                <action android:name="com.example.neomailautomator.DEBUG_SET_TEST_MODE" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
